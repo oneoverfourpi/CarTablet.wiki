@@ -6,7 +6,7 @@ Hardware Components:
 * [Android Tablet](https://github.com/oneoverfourpi/CarTablet/wiki/Android-Tablet)
 * Tablet Mount
 * IR Receiver, Bluetooth Transceiver
-* Steer Wheel IR Transmitter
+* Steering Wheel IR Transmitter
 
 Software Components:
 * Android Software
