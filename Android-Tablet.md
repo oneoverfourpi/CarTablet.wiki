@@ -12,3 +12,10 @@ Pros:
 Cons:
 * Only 8GB or 16GB internal storage memory
 * No ambient light sensor
+
+Details of FreedomPop's Tablet
+* LG G Pad F 7.0, LG-LK430
+* 8 GB Model, 3.20 GB Available
+* Android 5.0.1
+* Sprint SIM Card included
+* 
